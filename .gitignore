@@ -1,0 +1,15 @@
+# Environments
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+
+# Local Data Storage
+data/uploads/
+data/index/

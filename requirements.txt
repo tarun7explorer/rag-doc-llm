@@ -1,0 +1,48 @@
+# ============================================================
+# requirements.txt — Logistics RAG System (FREE LOCAL MODE)
+# Pinned & tested compatible versions — April 2026
+# ============================================================
+
+# ── Web framework ────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+starlette==0.41.3
+
+# ── Gradio (5.x fixes the HfFolder import crash) ─────────────
+gradio==5.29.1
+
+# ── Hugging Face ecosystem ───────────────────────────────────
+huggingface_hub==0.30.2
+sentence-transformers==3.4.1
+transformers==4.51.3
+tokenizers==0.21.1
+
+# ── Local QA model runtime (FREE — no API key) ───────────────
+# CPU-only torch (much smaller). Install separately first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+
+# ── Vector store ─────────────────────────────────────────────
+chromadb==0.6.3
+
+# ── Data / ML ────────────────────────────────────────────────
+pydantic==2.11.4
+numpy==1.26.4
+
+# ── Document parsing ─────────────────────────────────────────
+pymupdf==1.24.14
+python-docx==1.1.2
+pdfplumber==0.11.4
+
+# ── Text splitting ───────────────────────────────────────────
+langchain-text-splitters==0.3.8
+langchain-core==0.3.52
+
+# ── HTTP client ──────────────────────────────────────────────
+httpx==0.28.1
+requests==2.32.3
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv==1.1.0
+tqdm==4.67.1

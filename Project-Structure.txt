@@ -1,0 +1,39 @@
+ultra-doc-intelligence/
+│
+├── api/
+│   ├── main.py            # Primary entrypoint (FastAPI server + Mounted Gradio UI)
+│   ├── routes.py          # POST /upload, /ask, /extract endpoints
+│
+├── ui/
+│   ├── app.py             # Gradio UI components
+│
+├── core/
+│   ├── parser.py          # [ALREADY BUILT]
+│   ├── chunker.py         # [ALREADY BUILT]
+│   ├── embeddings.py      # Local embeddings (sentence-transformers)
+│   ├── vectorstore.py     # Local vector database setup (ChromaDB)
+│   ├── hf_client.py       # NEW: Hugging Face API connection logic
+│
+├── rag/
+│   ├── retriever.py       # Context retrieval logic
+│   ├── generator.py       # Generating answers using hf_client.py
+│   ├── guardrails.py      # Hallucination checks 
+│   ├── scoring.py         # Confidence score logic
+│
+├── extraction/
+│   ├── extractor.py       # Structured data extraction using strict JSON prompting
+│   ├── schema.py          # Pydantic models for the shipment data
+│
+├── utils/
+│   ├── prompts.py         # System prompts for RAG and extraction
+│   ├── helpers.py         
+│
+├── data/                  
+│   ├── uploads/           # Temporary document storage
+│   ├── index/             # Local vector database storage
+│
+├── Dockerfile             # Much simpler now! Just Python + Uvicorn
+├── requirements.txt       # Removed llama-cpp-python, added huggingface_hub
+├── .env.example           # Template to show where HF_TOKEN goes
+├── .gitignore             
+├── README.md
